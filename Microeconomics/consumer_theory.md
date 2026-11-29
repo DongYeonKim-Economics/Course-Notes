@@ -1,3 +1,4 @@
+```latex
 \documentclass[11pt,a4paper]{article}
 \usepackage{kotex,amsmath,amssymb,bm,booktabs,array,tabularx,geometry,tikz,pgfplots,caption,subcaption,hyperref,xcolor}
 \usetikzlibrary{arrows.meta,positioning,calc}
@@ -246,3 +247,4 @@ $p=(1,1)^\top$이면 $Sp=0$이고 행렬식은 0이다. 고유값은 $0,-4$이�
 CV와 EV는 평가 기준 가격이 다르며, 둘 다 지출함수에 기반한다. EV는 Slutsky Compensation이 아니다.
 \par\smallskip\noindent\textbf{Reference:} Varian, H. R. (1992). \textit{Microeconomic Analysis}, 3rd ed. W. W. Norton. Chapters 7--8.
 \end{document}
+```
