@@ -1,4 +1,4 @@
-# Consumer Theory
+# Consumer Theory - Duality
 
 Duality, Compensation, and the Slutsky Equation
 
