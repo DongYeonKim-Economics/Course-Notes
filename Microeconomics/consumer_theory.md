@@ -281,7 +281,7 @@ S=\begin{bmatrix}x_{1,p_1}&x_{1,p_2}\\x_{2,p_1}&x_{2,p_2}\end{bmatrix}+\begin{bm
 $D_mx$는 $n\times1$ 벡터이며 $x^\top$은 $1\times n$ 벡터이다. 외적의 계수는 최대 1이다.
 
 ```math
-\operatorname{rank}(D_mx\,x^\top)\leq1,\qquad (D_mx\,x^\top)\mathrm{d} p=D_mx(x^\top\mathrm{d} p).
+\mathrm{rank}(D_mx\,x^\top)\leq1,\qquad (D_mx\,x^\top)\mathrm{d} p=D_mx(x^\top\mathrm{d} p).
 ```
 
 여러 가격변화가 하나의 소득 보상액 $x^\top\mathrm{d} p$로 집약되고, 여기에 소득반응 벡터를 곱하면 모든 재화의 보정항을 구한다.
@@ -358,7 +358,7 @@ e(\theta p^a+(1-\theta)p^b,u)\geq\theta e(p^a,u)+(1-\theta)e(p^b,u).
 \sum_j p_j\frac{\partial h_i}{\partial p_j}=0,\qquad\boxed{Sp=0}.
 ```
 
-$p\ne0$이므로 $\det S=0$, $\operatorname{rank}(S)\leq n-1$이다. 모든 가격이 비례적으로 변하는 방향에는 대체효과가 없기 때문에 음의 정부호가 아닌 음의 준정부호이다.
+$p\ne0$이므로 $\det S=0$, $\mathrm{rank}(S)\leq n-1$이다. 모든 가격이 비례적으로 변하는 방향에는 대체효과가 없기 때문에 음의 정부호가 아닌 음의 준정부호이다.
 
 ### 간단한 행렬 예시
 
